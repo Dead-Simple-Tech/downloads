@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "product": "strata",
+  "channel": "stable",
+  "version": "1.0.0",
+  "releaseUrl": "https://github.com/Dead-Simple-Tech/downloads/releases/tag/strata-v1.0.0",
+  "checksumsUrl": "https://github.com/Dead-Simple-Tech/downloads/releases/download/strata-v1.0.0/SHA256SUMS",
+  "installers": [
+    {
+      "platform": "linux",
+      "architecture": "x64",
+      "format": "deb",
+      "url": "https://github.com/Dead-Simple-Tech/downloads/releases/download/strata-v1.0.0/strata_1.0.0.rc5.1_amd64.deb",
+      "sha256": "4ab1fd5308de47c70f17e8498f987d68f13aa61c7a03883ff7cd4a3e2d2274fd"
+    },
+    {
+      "platform": "linux",
+      "architecture": "x64",
+      "format": "rpm",
+      "url": "https://github.com/Dead-Simple-Tech/downloads/releases/download/strata-v1.0.0/strata-1.0.0-0.rc5.1.x86_64.rpm",
+      "sha256": "db2d64c565042f205b9aededca60a618c55417b3baa9cc6c98920673836dac23"
+    }
+  ]
+}
